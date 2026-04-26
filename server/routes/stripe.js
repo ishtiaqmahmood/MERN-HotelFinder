@@ -1,9 +1,9 @@
 import express from "express";
-import { createConnectAccount } from "../controllers/stripe";
-import { requireSignin } from "../middlewares";
+import { createConnectAccount } from "../controllers/stripe.js";
+import { requireSignin } from "../middlewares/index.js";
 
 const router = express.Router();
 
 router.post("/create-connect-account", requireSignin, createConnectAccount);
 
-module.exports = router;
+export default router;

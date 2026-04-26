@@ -17,7 +17,7 @@ const config = {
 
 const { Option } = Select;
 
-const newhotels = () => {
+const Newhotels = () => {
   const { auth } = useSelector((state) => ({ ...state }));
   const { token } = auth;
   const [values, setValues] = useState({
@@ -204,4 +204,4 @@ const newhotels = () => {
   );
 };
 
-export default newhotels;
+export default Newhotels;

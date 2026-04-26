@@ -1,13 +1,13 @@
 import axios from "axios";
 import { useState } from "react";
 import { toast } from "react-toastify";
-import { Login } from "../actions/auth";
+import { Login as loginUser } from "../actions/auth";
 import LoginForm from "../components/LoginForm";
 import { useDispatch } from "react-redux";
 import { useRouter } from "next/router";
 import Link from "next/link";
 
-const login = () => {
+const Login = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
 
@@ -70,4 +70,4 @@ const login = () => {
   );
 };
 
-export default login;
+export default Login;

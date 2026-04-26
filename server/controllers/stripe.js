@@ -1,4 +1,4 @@
-import User from "../models/user";
+import User from "../models/user.js";
 import Stripe from "stripe";
 import queryString from "query-string";
 

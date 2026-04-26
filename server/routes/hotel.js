@@ -9,8 +9,8 @@ import {
   getSingleHotelData,
   updateHotelData,
   searchListings,
-} from "../controllers/hotel";
-import { requireSignin, hotelOwner } from "../middlewares";
+} from "../controllers/hotel.js";
+import { requireSignin, hotelOwner } from "../middlewares/index.js";
 
 const router = express.Router();
 
@@ -29,4 +29,4 @@ router.put(
 );
 router.post("/search-listings", searchListings);
 
-module.exports = router;
+export default router;
