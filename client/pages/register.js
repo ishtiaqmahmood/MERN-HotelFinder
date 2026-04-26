@@ -3,7 +3,7 @@ import RegisterForm from "../components/RegisterForm";
 import axios from "axios";
 import { toast } from "react-toastify";
 import { useRouter } from "next/router";
-import { Register } from "../actions/auth";
+import { Register as registerUser } from "../actions/auth";
 import Link from "next/link";
 
 function register() {
@@ -17,7 +17,7 @@ function register() {
     e.preventDefault();
     // console.table({ name, email, password });
     try {
-      const response = await Register({
+      const response = await registerUser({
         name,
         email,
         password,
@@ -57,4 +57,4 @@ function register() {
   );
 }
 
-export default register;
+export default Register;

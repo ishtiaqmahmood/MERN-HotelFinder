@@ -1,9 +1,9 @@
 import express from "express";
 import fs from "fs";
-const morgan = require("morgan");
+import morgan from "morgan";
 import cors from "cors";
 import mongoose from "mongoose";
-require("dotenv").config();
+import "dotenv/config";
 
 const app = express();
 
@@ -24,9 +24,13 @@ app.use(express.json());
 // route middleware
 
 //app.use("/api", router);
-fs.readdirSync("./routes").map((r) =>
-  app.use("/api", require(`./routes/${r}`))
-);
+import authRoutes from "./routes/auth.js";
+import hotelRoutes from "./routes/hotel.js";
+import stripeRoutes from "./routes/stripe.js";
+
+app.use("/api", authRoutes);
+app.use("/api", hotelRoutes);
+app.use("/api", stripeRoutes);
 
 // port
 const port = process.env.PORT || 5000;

@@ -11,7 +11,7 @@ import { toast } from "react-toastify";
 import { sellerHotels, deleteHotel } from "../actions/hotel.js";
 import SmallCard from "../components/cards/SmallCard.js";
 
-const seller = () => {
+const Seller = () => {
   const { auth } = useSelector((state) => ({ ...state }));
   const [loading, setLoading] = useState(false);
   const [hotels, setHotels] = useState([]);
@@ -105,7 +105,7 @@ const seller = () => {
             </button>
             <p className="text-muted">
               <small>
-                You'll be redirect to Stripe to complete the onboarding process.
+                You&apos;ll be redirect to Stripe to complete the onboarding process.
               </small>
             </p>
           </div>
@@ -134,4 +134,4 @@ const seller = () => {
   );
 };
 
-export default seller;
+export default Seller;

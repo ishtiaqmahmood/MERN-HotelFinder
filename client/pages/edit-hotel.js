@@ -17,7 +17,7 @@ const config = {
   countries: ["bd"],
 };
 
-const editHotel = () => {
+const EditHotel = () => {
   const { auth } = useSelector((state) => ({ ...state }));
   const { token } = auth;
   const router = useRouter();
@@ -227,4 +227,4 @@ const editHotel = () => {
   );
 };
 
-export default editHotel;
+export default EditHotel;

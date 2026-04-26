@@ -6,7 +6,7 @@ import TopNav from "../components/TopNav";
 import DashboardNav from "../components/DashboardNav";
 import ConnectNav from "../components/ConnectNav";
 
-const dashboard = () => {
+const Dashboard = () => {
   const { auth } = useSelector((state) => ({ ...state }));
   //const { user } = auth;
 
@@ -47,4 +47,4 @@ const dashboard = () => {
   );
 };
 
-export default dashboard;
+export default Dashboard;

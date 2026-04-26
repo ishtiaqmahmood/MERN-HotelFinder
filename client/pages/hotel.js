@@ -6,7 +6,7 @@ import { useRouter } from "next/router";
 import { diffDays } from "../actions/hotel";
 import TopNav from "../components/TopNav";
 
-const hotel = () => {
+const Hotel = () => {
   const [hotel, setHotel] = useState({});
   const [image, setImage] = useState("");
   const router = useRouter();
@@ -83,4 +83,4 @@ const hotel = () => {
   );
 };
 
-export default hotel;
+export default Hotel;

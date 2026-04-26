@@ -1,4 +1,4 @@
-import Hotel from "../models/hotel";
+import Hotel from "../models/hotel.js";
 import fs from "fs";
 
 export const createHotel = async (req, res) => {
@@ -99,7 +99,7 @@ export const searchListings = async (req, res) => {
   console.log(location, bed, date);
   const formDate = date.split(",");
   let result = await Hotel.find({
-    from: { $gte: new Date() },
+    from: { $gte: new Date() }, bed,
     location,
   })
     .select("-image.data")
